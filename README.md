@@ -44,6 +44,15 @@ Sales-Analytics/
 - Category-wise sales and profit analysis
 - SQL-based business analysis
 
+- . Project Highlights
+This explains what you built.
+
+For example:
+- Analyzed Superstore sales data using Python and SQL.
+- Created an interactive Power BI dashboard.
+- Tracked sales, profit, orders and customer performance.
+- Used Year and Region filters for interactive analysis.
+
 ## 📈 Power BI Dashboard
 
 An interactive dashboard developed to monitor key business performance indicators.
